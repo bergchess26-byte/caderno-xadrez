@@ -1,0 +1,243 @@
+body {
+  background: #f5f6f8;
+  color: #20242a;
+}
+
+.study-intro,
+.viewer-card {
+  border-radius: 0.9rem;
+}
+
+.topic-section h2 {
+  letter-spacing: -0.02em;
+}
+
+.notes-panel {
+  background: #fff;
+  border: 1px solid #e7e9ed;
+  border-radius: 0.9rem;
+  padding: 1.25rem;
+  line-height: 1.7;
+}
+
+.notes-panel h3 {
+  color: #25344a;
+  font-weight: 700;
+}
+
+.viewer-card .card-header {
+  border-radius: 0.9rem 0.9rem 0 0;
+}
+
+.pgn-viewer-host {
+  width: 100%;
+  min-width: 0;
+}
+
+/* O visualizador adapta o layout conforme a largura disponível. */
+.pgn-viewer-host .lpv {
+  max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  main.container {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  .notes-panel {
+    padding: 1rem;
+  }
+}
+
+
+
+
+/* =========================================
+   TEMA GREEN - LICHESS PGN VIEWER
+   ========================================= */
+
+.pgn-viewer-host {
+    --c-lpv-accent: #769656;
+    --c-lpv-accent-over: #ffffff;
+}
+
+/* Casas do tabuleiro */
+.pgn-viewer-host cg-board {
+    background:
+        conic-gradient(
+            #769656 25%,
+            #eeeed2 0 50%,
+            #769656 0 75%,
+            #eeeed2 0
+        ) 0 0 / 25% 25% !important;
+}
+
+/* Evita que as casas transparentes escondam o padrão */
+.pgn-viewer-host cg-board square.light,
+.pgn-viewer-host cg-board square.dark {
+    background-color: transparent;
+}
+
+
+/* 1. Destrava altura fixa no container principal do visualizador */
+.lpv,
+.lpv__wrap {
+  height: auto !important;
+  max-height: none !important;
+}
+
+/* 2. Força a área de lances a crescer e rolar por dentro */
+.lpv .lpv__moves,
+.lpv [class*="moves"] {
+  flex: 1 1 auto !important;
+  height: auto !important;
+  min-height: 280px !important;
+  max-height: 450px !important;
+  overflow-y: auto !important;
+}
+
+
+
+.sf-panel {
+  max-width: 920px;
+  margin: 12px auto 28px;
+  padding: 14px 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.sf-panel button {
+  padding: 6px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.sf-panel button:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.sf-panel button[data-action="analyze"] {
+  background: #2563eb;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.sf-panel button[data-action="analyze"]:hover {
+  background: #1d4ed8;
+}
+
+.sf-panel select {
+  padding: 4px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #ffffff;
+  font-size: 13px;
+}
+
+.sf-panel [data-role="status"] {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.sf-panel [data-role="eval"] {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.sf-panel [data-role="pv"] {
+  margin-top: 4px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #eef2f6;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12.5px;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+@media (max-width: 640px) {
+  .sf-panel {
+    padding: 12px;
+  }
+
+  .sf-panel label {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+}
+
+
+/* Container do visualizador */
+.lpv {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Evita ultrapassar o espaço disponível */
+.lpv__board {
+    max-width: 100%;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .lpv {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(220px, 0.7fr);
+        gap: 16px;
+        align-items: start;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .lpv {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .lpv__board,
+    .lpv__moves {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Coordenadas do tabuleiro */
+.lpv__board .coords {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* Coordenadas nas casas claras */
+.coord-light {
+    color: #386641;
+}
+
+/* Coordenadas nas casas escuras */
+.coord-dark {
+    color: #f1f5e9;
+}
+
+/* Inverte a posição da barra lateral */
+.black-orientation, .black-orientation .sf-eval-bar__label  {
+    transform: rotate(180deg);
+}
+
+

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Caderno de Estudos de Xadrez</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Estilos do Lichess PGN Viewer (build público da versão 2.4.5) 
+  <link href="https://cdn.jsdelivr.net/npm/lichess-pgn-viewer@2.4.5/dist/lichess-pgn-viewer.css" rel="stylesheet">-->
+
+  <link rel="stylesheet" href="css/lichess-pgn-viewer.css">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <span class="navbar-brand fw-semibold">♟ Caderno de Estudos</span>
+      <span class="navbar-text text-light-emphasis small">Anotações pessoais de xadrez</span>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-lg-5">
+    <header class="mb-4">
+      <div class="text-uppercase small text-primary fw-bold mb-2">Biblioteca pessoal</div>
+      <h1 class="h2 mb-2">Estratégia e abertura</h1>
+      <p class="text-secondary mb-0">
+        Exemplo de estudo organizado em tópicos. O texto fica no HTML e os comentários
+        táticos/teóricos ficam associados aos lances no PGN.
+      </p>
+    </header>
+
+    <section class="study-intro card border-0 shadow-sm mb-4">
+      <div class="card-body p-4">
+        <h2 class="h5">Objetivo do estudo</h2>
+        <p class="mb-0">
+          Registrar ideias retiradas dos livros, separar os temas em tópicos e usar
+          os tabuleiros para acompanhar a linha principal e suas variantes.
+          Cada tabuleiro abaixo possui seu próprio PGN e navegação independente.
+        </p>
+      </div>
+    </section>
+
+    <section class="topic-section mb-5">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <div>
+          <div class="text-uppercase small text-secondary fw-semibold">Tópico 01</div>
+          <h2 class="h4 mb-0">O centro e o desenvolvimento</h2>
+        </div>
+        <span class="badge text-bg-light border">Tabuleiro 01</span>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="notes-panel h-100">
+            <h3 class="h6">Anotações do livro</h3>
+            <p>
+              O controle do centro é um dos princípios fundamentais da abertura.
+              O avanço dos peões centrais pode ganhar espaço, mas também cria casas
+              que precisam ser observadas durante o desenvolvimento.
+            </p>
+            <p class="mb-0">
+              Observe especialmente como as peças menores entram em jogo e como
+              as pretas contestam o centro branco.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-7 offset-lg-2x">
+          <div class="viewer-card card border-0 shadow-sm">
+            <div class="card-header bg-white border-0 pt-3 px-3">
+              <h3 class="h6 mb-1">Linha principal — exemplo</h3>
+              <p class="small text-secondary mb-0">Siciliana: comentários e uma linha alternativa.</p>
+            </div>
+            <div class="card-body pt-2">
+              <div id="board-01" class="pgn-viewer-host" data-orientation="black"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="my-5">
+
+    <section class="topic-section mb-5">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-3">
+        <div>
+          <div class="text-uppercase small text-secondary fw-semibold">Tópico 02</div>
+          <h2 class="h4 mb-0">A luta pelas casas centrais</h2>
+        </div>
+        <span class="badge text-bg-light border">Tabuleiro 02</span>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="notes-panel h-100">
+            <h3 class="h6">Anotações do livro</h3>
+            <p>
+              Neste tópico, compare o plano de desenvolvimento das brancas com
+              as respostas das pretas. Uma mesma posição pode oferecer planos
+              diferentes dependendo da ordem dos lances.
+            </p>
+            <p class="mb-0">
+              Use os comentários dos lances para registrar detalhes específicos
+              e as variantes para comparar as continuações.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-7 offset-lg-2x">
+          <div class="viewer-card card border-0 shadow-sm">
+            <div class="card-header bg-white border-0 pt-3 px-3">
+              <h3 class="h6 mb-1">Linha principal — exemplo</h3>
+              <p class="small text-secondary mb-0">Ruy López: segundo tabuleiro independente.</p>
+            </div>
+            <div class="card-body pt-2">
+              <div id="board-02" class="pgn-viewer-host"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-top pt-3 mt-5 text-secondary small">
+      Caderno pessoal de estudos · Conteúdo e PGNs editados manualmente.
+    </footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="js/boards.js"></script>
+</body>
+</html>
